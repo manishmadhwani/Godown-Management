@@ -10,10 +10,10 @@ insert into CITIES (name, state) VALUES ('Jalgaon', 'Maharashtra');
 insert into CITIES (name, state) VALUES ('Bhusawal', 'Maharashtra');
 
 --- Register sample users
-insert into USERS (user_Name, contact_No, password) VALUES ('madhwm', '7977608828', 'Happier@2026');
+insert into USERS (user_Name, contact_No, password) VALUES ('madhwm', '7977608828', 'Happier');
 
-insert into USERS (user_Name, contact_No, password) VALUES ('saritaSales', '9421822959', 'Thankyou@2026');
-insert into USERS (user_Name, contact_No, password) VALUES ('nco', '9405666660', 'KiaSonet@2026');
+insert into USERS (user_Name, contact_No, password) VALUES ('SS', '9421822959', 'Thankyou');
+insert into USERS (user_Name, contact_No, password) VALUES ('nco', '9405666660', 'KiaSonet');
 
 
 --- Insert sample Items for users to put into godown
@@ -37,3 +37,7 @@ insert into ITEMS (comodity, type, marka_name, packing, address_from) VALUES ('R
 
 -- Basmati Rice
 insert into ITEMS (comodity, type, marka_name, packing, address_from) VALUES ('Rice', 'Basmati', 'Maamujaan', '30', 'Delhi');
+
+-- Sharbati Wheat
+insert into ITEMS (comodity, type, marka_name, packing, address_from) VALUES ('Wheat', 'Sharbati', 'Gaybachda', '30', 'Delhi');
+insert into ITEMS (comodity, type, marka_name, packing, address_from) VALUES ('Wheat', 'Sharbati', '777', '30', 'Delhi');

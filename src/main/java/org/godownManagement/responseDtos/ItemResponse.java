@@ -11,7 +11,9 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class ItemResponse {
 
+    long itemId;
     String comodity;
+    String type;
     String markaName;
     int packing;
     String addressFrom;
